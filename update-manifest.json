@@ -1,0 +1,10 @@
+{
+  "version": "0.2.23",
+  "platform": "win32",
+  "arch": "x64",
+  "runtime": "tauri-lite",
+  "downloadUrl": "https://github.com/daniel21dev/pos-lite-updates/releases/download/v0.2.23/paralel-pos-lite.zip",
+  "sha256": "3b2a3ed79d49db5c8e5bfce66b976182a62d7835432b115ece6c99bfa6dbfcd5",
+  "notes": "Primera distribución pública de Paralel POS Lite para Windows x64. Búsqueda automática de actualizaciones firmadas con instalación y reinicio elegidos por el usuario.",
+  "signature": "bf+n3cJbz8PdOdr/DB+zS0csGG7MqcLtbz3LGhO6hRW+TzrdWAz35crlrWfSYZMTJhN3L/HAmmB+HNWEoTm9AQ=="
+}
