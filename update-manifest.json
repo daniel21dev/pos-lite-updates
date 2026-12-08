@@ -1,10 +1,10 @@
 {
-  "version": "0.2.23",
+  "version": "0.2.24",
   "platform": "win32",
   "arch": "x64",
   "runtime": "tauri-lite",
-  "downloadUrl": "https://github.com/daniel21dev/pos-lite-updates/releases/download/v0.2.23/paralel-pos-lite.zip",
-  "sha256": "3b2a3ed79d49db5c8e5bfce66b976182a62d7835432b115ece6c99bfa6dbfcd5",
-  "notes": "Primera distribución pública de Paralel POS Lite para Windows x64. Búsqueda automática de actualizaciones firmadas con instalación y reinicio elegidos por el usuario.",
-  "signature": "bf+n3cJbz8PdOdr/DB+zS0csGG7MqcLtbz3LGhO6hRW+TzrdWAz35crlrWfSYZMTJhN3L/HAmmB+HNWEoTm9AQ=="
+  "downloadUrl": "https://github.com/daniel21dev/pos-lite-updates/releases/download/v0.2.24/paralel-pos-lite.zip",
+  "sha256": "eb5fedaf6916f31dcefe82dfbd578e9ebd1ce4599dc7f0b4533f512a4b828e98",
+  "notes": "Reduce el almacenamiento local con limpieza segura de archivos temporales y registros. Conserva las operaciones pendientes, los comprobantes y la compatibilidad con los datos de la caja.",
+  "signature": "gCo7KqaiAGA2Efbyhj4maTzIhHA42bMDcQrD94ZjbkyZP+Ri+NRuZ4ux7IQxjiSEMCc5fXwp+JVVZ4kryEeJBw=="
 }
